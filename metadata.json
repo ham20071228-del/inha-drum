@@ -1,0 +1,6 @@
+{
+  "name": "Inha Drum",
+  "description": "인하 드럼 — 유튜브 드럼 채보, 16분음표 스텝 시퀀서, 실시간 악보 플레이어 및 연습 스튜디오",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
